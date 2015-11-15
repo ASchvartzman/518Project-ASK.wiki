@@ -1,4 +1,3 @@
-# 518Project-ASK
 ## StreamVR
 #### Class Project for COS 518: Sumegha, Karan and Ariel.
 
